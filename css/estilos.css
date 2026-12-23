@@ -1,0 +1,149 @@
+/* ===== Colores reutilizables ===== */
+:root {
+  --principal: #14532d;
+  --principal-oscuro: #0c3a1f;
+  --fondo: #f4f6f4;
+  --texto: #1f2933;
+  --texto-suave: #52606d;
+  --borde: #d5dcd6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+/* ===== Encabezado ===== */
+.encabezado {
+  padding: 32px 20px;
+  color: #ffffff;
+  background: var(--principal);
+  text-align: center;
+}
+
+.encabezado h1 {
+  margin: 0 0 8px;
+}
+
+.encabezado p {
+  margin: 0;
+}
+
+/* ===== Contenido y botones ===== */
+.contenedor {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.boton {
+  padding: 12px 20px;
+  border: 2px solid var(--principal);
+  border-radius: 6px;
+  color: #ffffff;
+  background: var(--principal);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.boton:hover {
+  background: var(--principal-oscuro);
+}
+
+.boton-secundario {
+  color: var(--principal);
+  background: #ffffff;
+}
+
+.boton-secundario:hover {
+  background: #e3ece5;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.boton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+/* ===== Mensajes: app.js agrega la clase según el estado ===== */
+.mensaje {
+  padding: 12px 16px;
+  border: 1px solid var(--borde);
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.mensaje.cargando {
+  border-color: #93c5fd;
+  color: #1e3a8a;
+  background: #eff6ff;
+}
+
+.mensaje.exito {
+  border-color: #86efac;
+  color: #14532d;
+  background: #f0fdf4;
+}
+
+.mensaje.error {
+  border-color: #fca5a5;
+  color: #991b1b;
+  background: #fef2f2;
+}
+
+/* ===== Tarjetas: la cuadrícula se adapta al ancho de la pantalla ===== */
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tarjeta {
+  padding: 16px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.tarjeta img {
+  display: block;
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+}
+
+.tarjeta h2 {
+  margin: 12px 0 8px;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.tarjeta p {
+  margin: 4px 0;
+}
+
+.categoria {
+  color: var(--texto-suave);
+}
+
+.precio {
+  font-size: 1.2rem;
+  font-weight: 700;
+}

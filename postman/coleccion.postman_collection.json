@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Práctica API REST - DummyJSON",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "01 GET colección (200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products?limit=5"
+      },
+      "response": []
+    },
+    {
+      "name": "02 GET detalle (200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products/1"
+      },
+      "response": []
+    },
+    {
+      "name": "03 GET búsqueda (200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products/search?q=phone"
+      },
+      "response": []
+    },
+    {
+      "name": "04 GET inexistente (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products/999999"
+      },
+      "response": []
+    },
+    {
+      "name": "05 POST crear (201)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "https://dummyjson.com/products/add",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Teclado mecánico Andino\",\n  \"price\": 45.9,\n  \"category\": \"accesorios\",\n  \"stock\": 20,\n  \"brand\": \"Marca Ficticia\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06 GET producto creado (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products/195"
+      },
+      "response": []
+    },
+    {
+      "name": "07 DELETE eliminar (200)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "https://dummyjson.com/products/1"
+      },
+      "response": []
+    },
+    {
+      "name": "08 GET después de DELETE (200)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "https://dummyjson.com/products/1"
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de productos | Consumo de API REST</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- "defer" hace que el script se ejecute cuando el HTML ya está cargado -->
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Catálogo de productos</h1>
+    <p>Datos obtenidos de la API REST pública DummyJSON.</p>
+  </header>
+
+  <main class="contenedor">
+    <div class="acciones">
+      <!-- Actividad B: solicitud correcta -->
+      <button id="btnConsultar" class="boton" type="button">Consultar productos</button>
+      <!-- Actividad D: solicitud a un recurso inexistente -->
+      <button id="btnError" class="boton boton-secundario" type="button">Probar producto inexistente</button>
+    </div>
+
+    <!-- Mensajes de carga, éxito o error. role="status" los anuncia a lectores de pantalla -->
+    <p id="mensaje" class="mensaje" role="status">Presione «Consultar productos» para iniciar.</p>
+
+    <!-- Aquí JavaScript agrega una tarjeta por cada producto -->
+    <section id="listaProductos" class="lista" aria-label="Lista de productos"></section>
+  </main>
+</body>
+</html>
